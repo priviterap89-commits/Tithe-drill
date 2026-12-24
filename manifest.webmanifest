@@ -1,0 +1,16 @@
+{
+  "name": "Tithe drill",
+  "short_name": "Tithe",
+  "description": "Secondary mission practice for a Genestealer Cults Disruption list: score a hand of cards, learn all 18, and see which unit should pay.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e262d",
+  "theme_color": "#0e262d",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
